@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+<!-- coderabbit-ai-generated:v1 -->
 
-# Run and deploy your AI Studio app
+<!-- coderabbit-ai-generated-section:v1:cab7139922398095f922c0a3e2e898efe4f69e4a17aeb9bd27d836503b138823 -->
 
-This contains everything you need to run your app locally.
+# Storm Chaser: Into the Vortex
 
-View your app in AI Studio: https://ai.studio/apps/0ca70d69-18b2-4d42-a276-efd91671d2fd
+A browser-based storm-chasing prototype. Drive across a procedurally rendered Oklahoma landscape, follow a moving storm, switch radar layers and document the tornado. The weather, alerts and observations are simulated for gameplay; they are not real forecasts or a scientific model.
 
-## Run Locally
+## Run locally
 
-**Prerequisites:**  Node.js
+Requires Node.js.
+
+```sh
+npm install
+npm run dev
+```
+
+Open the URL printed by Vite. WebGL renders the 3D scene; a Canvas projection is used when WebGL is unavailable.
+
+## Controls
+
+- **W / Up:** accelerate; **S / Down:** brake
+- **A / D or Left / Right:** steer
+- **C:** switch camera
+- **F:** capture an observation within 1.5 miles while travelling under 35 mph
+- **P:** pause
+
+Use the radar tabs to switch between simulated reflectivity and velocity.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+<!-- /coderabbit-ai-generated:v1 -->
